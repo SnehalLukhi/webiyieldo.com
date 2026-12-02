@@ -85,7 +85,7 @@ const Header = () => {
       <header ref={barRef} className="sticky top-0 z-50 border-b border-line bg-paper/90 backdrop-blur supports-[backdrop-filter]:bg-paper/80">
         <div className="wrap flex h-[68px] items-center justify-between gap-4">
           <Link to="/" aria-label="Webiyieldo, home" className="shrink-0">
-            <Logo />
+            <Logo className="h-7 sm:h-8" />
           </Link>
 
           {/* Desktop segmented nav */}

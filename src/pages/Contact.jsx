@@ -1,4 +1,4 @@
-import { Clock, Mail, MapPin, Send, Sparkles } from 'lucide-react'
+import { Clock, Mail, Send, Sparkles } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import { Accordion, DemoNote, DemoNotice, Field, PageHero, Section } from '../components/ui'
 import { CONTACT, SITE } from '../data/content'
@@ -21,7 +21,6 @@ const Contact = () => {
 
   const info = [
     { icon: Mail, title: 'Email', lines: [SITE.email], note: 'Send us an email anytime', href: `mailto:${SITE.email}` },
-    { icon: MapPin, title: 'Address', lines: SITE.address, note: 'Visit our office', href: SITE.mapsUrl },
     { icon: Clock, title: 'Business Hours', lines: ['Monday - Friday: 9:00 AM - 6:00 PM', 'Saturday: 10:00 AM - 4:00 PM', 'Sunday: Closed'], note: "We're here to help" },
   ]
 

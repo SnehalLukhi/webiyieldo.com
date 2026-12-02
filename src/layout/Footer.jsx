@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Check, Clock, Mail, MapPin } from 'lucide-react'
+import { ArrowRight, Check, Clock, Mail } from 'lucide-react'
 import Logo from '../components/Logo'
 import { FOOTER, SITE } from '../data/content'
 import { track } from '../utils/tracking'
@@ -88,7 +88,7 @@ const Footer = () => {
         <div className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <Link to="/" aria-label="Webiyieldo, home" className="inline-block">
-              <Logo tone="dark" size="lg" />
+              <Logo tone="dark" className="h-8 sm:h-9" />
             </Link>
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-fog">{SITE.tagline}</p>
           </div>
@@ -129,18 +129,6 @@ const Footer = () => {
                 <a href={`mailto:${SITE.email}`} className="break-all pt-1 text-paper/90 hover:text-jade-400">
                   {SITE.email}
                 </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-jade-500/15 text-jade-400">
-                  <MapPin className="h-4 w-4" aria-hidden="true" />
-                </span>
-                <address className="pt-1 not-italic leading-snug text-paper/90">
-                  {SITE.address.map((line) => (
-                    <span key={line} className="block">
-                      {line}
-                    </span>
-                  ))}
-                </address>
               </li>
               <li className="flex items-start gap-3">
                 <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-jade-500/15 text-jade-400">
