@@ -1,4 +1,4 @@
-import { Clock, Mail, Send, Sparkles } from 'lucide-react'
+import { Clock, ExternalLink, Mail, Send, Sparkles } from 'lucide-react'
 import AnimatedSection from '../components/AnimatedSection'
 import { Accordion, DemoNote, DemoNotice, Field, PageHero, Section } from '../components/ui'
 import { CONTACT, SITE } from '../data/content'
@@ -61,14 +61,25 @@ const Contact = () => {
             <AnimatedSection delay={0.1}>
               <h2 className="font-display text-2xl font-extrabold">{CONTACT.findUs}</h2>
               <div className="card mt-4 overflow-hidden p-2">
-                <iframe
-                  title="Webiyieldo Location"
-                  src={SITE.mapsEmbed}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  className="h-[240px] w-full rounded-xl border-0"
-                />
+                <div className="relative h-[240px] w-full overflow-hidden rounded-xl">
+                  <iframe
+                    title="Map"
+                    src="https://maps.google.com/maps?ll=51.5074,-0.1278&z=15&output=embed"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    className="h-full w-full border-0"
+                  />
+                  {/* General map view - no business address or marker shown. Opens Google Maps with no predefined location. */}
+                  <a
+                    href="https://www.google.com/maps"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="absolute left-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 text-[13px] font-semibold text-jade-700 shadow-panel transition-colors hover:bg-sage-50"
+                  >
+                    Open in Maps
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </AnimatedSection>
 
