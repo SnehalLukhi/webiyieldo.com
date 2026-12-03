@@ -1,4 +1,4 @@
-import logo from '../assets/logoo.svg'
+import logo from '../assets/icon.svg'
 
 // Official Webyieldo logo, used as supplied. The source file has some empty canvas around
 // the artwork, so the image sits inside a clipping box matching the artwork's real bounds
