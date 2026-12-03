@@ -171,9 +171,6 @@
   .seg-item:hover { @apply bg-white text-graphite; }
   .seg-item[data-active='true'] { @apply bg-graphite text-white; }
 
-  .snap-row { scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: rgb(var(--jade-600)) transparent; }
-  .snap-row > * { scroll-snap-align: start; }
-
   .tl-line { background: linear-gradient(to bottom, rgb(var(--jade-500)), rgb(var(--jade-500) / 0.15)); }
 }
 

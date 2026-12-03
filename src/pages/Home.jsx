@@ -1,6 +1,5 @@
-import { useRef } from 'react'
-import { useReducedMotion } from 'framer-motion'
-import { ArrowLeft, ArrowRight, Sparkles } from 'lucide-react'
+import { useState } from 'react'
+import { ArrowRight, Sparkles } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import AdBanner from '../components/AdBanner'
 import AnimatedSection from '../components/AnimatedSection'
@@ -13,16 +12,13 @@ import { HOME } from '../data/content'
 import { track } from '../utils/tracking'
 import useDocTitle from '../utils/useDocTitle'
 
+const SERVICES_PER_PAGE = 3
+
 const Home = () => {
   useDocTitle()
-  const rowRef = useRef(null)
-  const reduce = useReducedMotion()
-
-  const scrollRow = (dir) => {
-    const el = rowRef.current
-    if (!el) return
-    el.scrollBy({ left: dir * Math.max(el.clientWidth * 0.8, 300), behavior: reduce ? 'auto' : 'smooth' })
-  }
+  const [servicesPage, setServicesPage] = useState(0)
+  const serviceTotalPages = Math.ceil(HOME.services.length / SERVICES_PER_PAGE)
+  const pagedServices = HOME.services.slice(servicesPage * SERVICES_PER_PAGE, servicesPage * SERVICES_PER_PAGE + SERVICES_PER_PAGE)
 
   return (
     <div>
@@ -89,36 +85,18 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Services carousel */}
+      {/* Services */}
       <Section className="pb-20 pt-6 sm:pb-28">
         <div className="wrap">
-          <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
-            <SectionHead {...HOME.servicesHead} />
-            <div className="flex gap-2">
-              <button type="button" onClick={() => scrollRow(-1)} aria-label="Previous services" className="flex h-12 w-12 items-center justify-center rounded-xl border border-graphite/20 bg-white text-graphite transition-colors hover:border-jade-700 hover:bg-jade-700 hover:text-white">
-                <ArrowLeft className="h-5 w-5" aria-hidden="true" />
-              </button>
-              <button type="button" onClick={() => scrollRow(1)} aria-label="Next services" className="flex h-12 w-12 items-center justify-center rounded-xl border border-graphite/20 bg-white text-graphite transition-colors hover:border-jade-700 hover:bg-jade-700 hover:text-white">
-                <ArrowRight className="h-5 w-5" aria-hidden="true" />
-              </button>
-            </div>
-          </div>
+          <SectionHead {...HOME.servicesHead} />
 
           <AnimatedSection delay={0.1} className="mt-10">
             <AdBanner title={HOME.banner.title} image={HOME.banner.image} href="/offer" onClick={() => track('ad_click', { location: 'home_top_ad' })} />
           </AnimatedSection>
-        </div>
 
-        <div
-          ref={rowRef}
-          tabIndex={0}
-          role="region"
-          aria-label="Services carousel"
-          className="snap-row wrap mt-10 flex gap-5 overflow-x-auto pb-6 pt-2 [scroll-padding-left:1.25rem] sm:[scroll-padding-left:2rem]"
-        >
-          {HOME.services.map((s) => (
-            <div key={s.title} className="w-[84%] shrink-0 sm:w-[350px]">
-              <article className="card card-hover group flex h-full flex-col overflow-hidden">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {pagedServices.map((s) => (
+              <article key={s.title} className="card card-hover group flex h-full flex-col overflow-hidden">
                 <div className="relative">
                   <SmartImage
                     src={s.image}
@@ -148,8 +126,29 @@ const Home = () => {
                   </div>
                 </div>
               </article>
-            </div>
-          ))}
+            ))}
+          </div>
+
+          {serviceTotalPages > 1 && (
+            <nav aria-label="Services pagination" className="mt-10 flex items-center justify-center gap-2">
+              {Array.from({ length: serviceTotalPages }, (_, i) => (
+                <button
+                  key={i}
+                  type="button"
+                  onClick={() => setServicesPage(i)}
+                  aria-label={`Page ${i + 1}`}
+                  aria-current={servicesPage === i ? 'page' : undefined}
+                  className={`flex h-12 w-12 items-center justify-center rounded-xl border font-display text-sm font-bold transition-colors ${
+                    servicesPage === i
+                      ? 'border-jade-700 bg-jade-700 text-white'
+                      : 'border-graphite/20 bg-white text-graphite hover:border-jade-700 hover:bg-jade-700 hover:text-white'
+                  }`}
+                >
+                  {i + 1}
+                </button>
+              ))}
+            </nav>
+          )}
         </div>
       </Section>
 
