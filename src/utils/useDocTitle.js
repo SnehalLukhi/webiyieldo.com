@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 
-const BASE = 'Webiyieldo.com'
+const BASE = 'Webyieldo.com'
 
 /** Sets the browser tab title for the current page. */
 export default function useDocTitle(title) {

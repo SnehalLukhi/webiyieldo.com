@@ -1,4 +1,4 @@
-// All page copy lives here (Webiyieldo brand).
+// All page copy lives here (Webyieldo brand).
 // Nothing in this file is sent anywhere.
 import {
   Search, Share2, Target, DollarSign, BarChart3, Rocket, Brain, Zap, MousePointer, TrendingUp,
@@ -8,8 +8,8 @@ import {
 } from 'lucide-react'
 
 export const SITE = {
-  name: 'Webiyieldo',
-  email: 'info@webiyieldo.com',
+  name: 'Webyieldo',
+  email: 'info@Webyieldo.com',
   address: ['531A Upper Cross Street', '#04-95 Hong Lim Complex', 'Singapore-051531'],
   mapsUrl:
     'https://www.google.com/maps/search/?api=1&query=531A+Upper+Cross+Street+%2304-95+Hong+Lim+Complex+Singapore+051531',
@@ -110,7 +110,7 @@ export const HOME = {
   },
   why: {
     title: 'Why Choose',
-    accent: 'Webiyieldo?',
+    accent: 'Webyieldo?',
     sub: 'We combine technical expertise with creative vision to deliver exceptional results that drive real business growth.',
     items: [
       { icon: Award, title: 'Expert Team', desc: 'Our certified digital marketing experts bring years of experience and proven strategies to every project, ensuring maximum ROI.' },
@@ -141,9 +141,9 @@ export const HOME = {
     ],
   },
   testimonials: [
-    { name: 'Sarah Johnson', company: 'TechStart Inc.', role: 'CEO', content: 'Webiyieldo transformed our digital presence. Their team delivered an exceptional web application that exceeded our expectations.', rating: 5 },
+    { name: 'Sarah Johnson', company: 'TechStart Inc.', role: 'CEO', content: 'Webyieldo transformed our digital presence. Their team delivered an exceptional web application that exceeded our expectations.', rating: 5 },
     { name: 'Michael Chen', company: 'E-commerce Solutions', role: 'CTO', content: "Outstanding mobile app development. The team's expertise and attention to detail made all the difference.", rating: 5 },
-    { name: 'Emily Rodriguez', company: 'Creative Agency', role: 'Creative Director', content: 'Professional, reliable, and innovative. Webiyieldo helped us achieve our digital transformation goals.', rating: 5 },
+    { name: 'Emily Rodriguez', company: 'Creative Agency', role: 'Creative Director', content: 'Professional, reliable, and innovative. Webyieldo helped us achieve our digital transformation goals.', rating: 5 },
   ],
   cta: {
     heading: 'Ready to Scale Your Revenue?',
@@ -158,14 +158,14 @@ export const TESTIMONIALS_HEAD = { kicker: 'Client Love', title: 'What Clients S
 export const ABOUT = {
   badge: 'About Our Mission',
   titleA: 'About',
-  titleAccent: 'Webiyieldo',
+  titleAccent: 'Webyieldo',
   heroA: "We're the",
   heroEm: 'digital marketing and revenue growth experts',
   heroB: 'who turn traffic into profit. Our data-driven approach and innovative strategies help businesses scale faster than ever.',
   story: {
     kicker: 'Our Story',
     title: 'Who We Are',
-    p1a: 'Webiyieldo is a',
+    p1a: 'Webyieldo is a',
     p1em: 'performance-driven digital marketing agency',
     p1b: "specializing in revenue growth, conversion optimization, and scalable marketing systems. Founded in 2019, we've evolved from a small startup to a trusted growth partner for businesses worldwide.",
     p2a: 'Our team of',
@@ -236,7 +236,7 @@ export const ABOUT = {
     ],
   },
   testimonials: [
-    { name: 'Alex Morgan', company: 'FinTech Co.', role: 'Founder', content: 'Webiyieldo accelerated our launch and improved conversions by 35%. Their data-driven approach transformed our marketing ROI.', rating: 5 },
+    { name: 'Alex Morgan', company: 'FinTech Co.', role: 'Founder', content: 'Webyieldo accelerated our launch and improved conversions by 35%. Their data-driven approach transformed our marketing ROI.', rating: 5 },
     { name: 'Sarah Williams', company: 'E-commerce Solutions', role: 'CMO', content: 'The team delivered exceptional results across all channels. Our revenue increased by 300% within the first year.', rating: 5 },
     { name: 'David Chen', company: 'SaaS Startup', role: 'CEO', content: 'Outstanding expertise in digital marketing. They built a scalable growth system that continues to drive results.', rating: 5 },
   ],
@@ -320,7 +320,7 @@ export const SERVICES_PAGE = {
   },
   why: {
     title: 'Why Choose',
-    accent: 'Webiyieldo?',
+    accent: 'Webyieldo?',
     sub: 'Clear KPIs, transparent reporting, and growth experiments that compound your success.',
     stats: [
       { icon: Award, n: '5+', l: 'Years of Experience' },
@@ -369,7 +369,7 @@ export const CAREER = {
   badge: "We're hiring",
   title: 'Join Our Growth & Monetisation Team',
   sub: 'Help brands acquire users, increase conversions, and scale revenue through paid media, SEO, CRO, and partnerships.',
-  whyTitle: 'Why Work at Webiyieldo?',
+  whyTitle: 'Why Work at Webyieldo?',
   whySub: 'Own outcomes, not tickets. We reward experiments that move the needle on revenue and customer lifetime value.',
   benefits: [
     { icon: Trophy, title: 'Performance Bonuses', description: 'Revenue-share and KPI bonuses for real impact' },
@@ -533,7 +533,7 @@ export const QUOTE_PAGES = {
       ],
     },
     why: {
-      title: 'Why Choose Webiyieldo?',
+      title: 'Why Choose Webyieldo?',
       sub: "We're not just another arbitrage company. We're your strategic partner in maximizing search revenue.",
       items: [
         { icon: Target, title: 'Precision Targeting', description: 'AI-powered traffic routing to maximize yield across all partners' },
@@ -611,7 +611,7 @@ export const QUOTE_PAGES = {
       ],
     },
     why: {
-      title: 'Why Choose Webiyieldo for Social Media?',
+      title: 'Why Choose Webyieldo for Social Media?',
       sub: "We're not just another social media agency. We're your strategic partner in maximizing social revenue.",
       items: [
         { icon: Target, title: 'Revenue-Focused', description: 'Every strategy is designed to generate measurable revenue and ROI' },
@@ -688,7 +688,7 @@ export const QUOTE_PAGES = {
       ],
     },
     why: {
-      title: 'Why Choose Webiyieldo?',
+      title: 'Why Choose Webyieldo?',
       sub: "We're not just another monetization company. We're your strategic partner in maximizing revenue across all platforms.",
       items: [
         { icon: Target, title: 'Platform Expertise', description: 'Deep knowledge of App, Web, and Game monetization best practices' },
@@ -709,7 +709,7 @@ export const QUOTE_PAGES = {
 export const PRIVACY = {
   title: 'Privacy Policy',
   sections: [
-    { title: 'Information We Collect', paras: ['At Webiyieldo, we collect information you provide directly to us (for example when you request a quote, subscribe, or contact support). This can include your name, company, email, phone, website URL, budget range and project details you share. We also collect certain data automatically such as device information, IP address, pages visited and interactions with our site.'] },
+    { title: 'Information We Collect', paras: ['At Webyieldo, we collect information you provide directly to us (for example when you request a quote, subscribe, or contact support). This can include your name, company, email, phone, website URL, budget range and project details you share. We also collect certain data automatically such as device information, IP address, pages visited and interactions with our site.'] },
     { title: 'How We Use Your Information', paras: ['We use the information we collect to:'], list: ['Provide, maintain, and improve our services', 'Process transactions and send related information', 'Send technical notices, updates, and support messages', 'Respond to your comments and questions', 'Monitor and analyze trends and usage', 'Run digital marketing campaigns (paid media, email) with your consent', 'Measure conversions and attribute revenue to campaigns'] },
     { title: 'Information Sharing', paras: ['We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in this policy. We may share your information in certain limited circumstances, such as with service providers who assist us in operating our website or conducting our business.'] },
     { title: 'Cookies, Pixels and Analytics', paras: ['We use cookies and similar technologies (including pixels and tags) to operate the site, remember preferences and understand performance. We also use analytics tools (e.g., Google Analytics 4) to measure usage, and advertising platforms (e.g., Google/Meta/LinkedIn) to run campaigns and measure conversions.'], list: ['You can control cookies via your browser settings.', 'We may use server-side tagging or third-party platforms for more accurate attribution.', 'Data is aggregated and not used to identify you personally unless you submit forms.'] },

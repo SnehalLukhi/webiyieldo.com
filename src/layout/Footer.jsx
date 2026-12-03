@@ -87,7 +87,7 @@ const Footer = () => {
         {/* Link grid */}
         <div className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Link to="/" aria-label="Webiyieldo, home" className="inline-block">
+            <Link to="/" aria-label="Webyieldo, home" className="inline-block">
               <Logo tone="dark" className="h-8 sm:h-9" />
             </Link>
             <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-fog">{SITE.tagline}</p>
@@ -147,8 +147,8 @@ const Footer = () => {
         </div>
 
         <div className="flex flex-col items-start justify-between gap-3 border-t border-white/10 py-6 text-[13.5px] text-fog sm:flex-row sm:items-center">
-          <p>&copy; {year} Webiyieldo. All rights reserved.</p>
-          <p>Built with ❤️ by Webiyieldo Team</p>
+          <p>&copy; {year} Webyieldo. All rights reserved.</p>
+          <p>Built with ❤️ by Webyieldo Team</p>
         </div>
       </div>
     </footer>
