@@ -1,25 +1,22 @@
-import logoLight from '../assets/Webyieldo_logo.svg'
-import logoOnDark from '../assets/Webyieldo_5_ondark.svg'
+import logo from '../assets/logoo.svg'
 
 // Official Webyieldo logo, used as supplied. The source file has some empty canvas around
 // the artwork, so the image sits inside a clipping box matching the artwork's real bounds
-// (x 21.1, y 727.7, 5320.5 x 950.3 of a 5349 x 2402 canvas). Proportions are preserved.
-// The file's dark letters are near-black, so tone="dark" (graphite backgrounds, e.g. the
-// footer) swaps in a copy with only those letters recoloured to the site's off-white.
-const Logo = ({ tone = 'light', className = 'h-8' }) => (
+// (x 21.1, y 727.7, 5056.1 x 950.3 of a 5349 x 2402 canvas). Proportions are preserved.
+const Logo = ({ className = 'h-8' }) => (
   <span
     role="img"
     aria-label="Webyieldo"
     className={`relative block shrink-0 overflow-hidden ${className}`}
-    style={{ aspectRatio: '5320.5 / 950.3' }}
+    style={{ aspectRatio: '5056.1 / 950.3' }}
   >
     <img
-      src={tone === 'dark' ? logoOnDark : logoLight}
+      src={logo}
       alt=""
       aria-hidden="true"
       draggable="false"
       className="absolute max-w-none select-none"
-      style={{ width: '100.536%', left: '-0.397%', top: '-76.58%', height: 'auto' }}
+      style={{ width: '105.793%', left: '-0.417%', top: '-76.57%', height: 'auto' }}
     />
   </span>
 )
